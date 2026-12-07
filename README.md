@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**nishamadhu016-dotcom/nishamadhu016-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there 👋 I'm Madhunisha M
 
-Here are some ideas to get you started:
+🎓 B.Sc Computer Science with Cognitive Systems Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Aspiring Software Developer
+
+## About Me
+- Interested in Software Development.
+- Currently learning Python, HTML and CSS.
+- Passionate about learning new technologies.
+- Building beginner-level programming projects.
+
+## Technical Skills
+- Python
+- HTML
+- CSS
+
+## My Projects
+- To-Do List Application
+- Calculator
+- Password Generator
+- Mini ATM System
+
+## Thank You!
+Thanks for visiting my GitHub profile! 😊
